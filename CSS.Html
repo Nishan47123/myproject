@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Basics</title>
+  <link rel="stylesheet" href="Style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Web Tech Demo</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="Html.Html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="CSS.Html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.Html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="js.Html">JavaScript</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.Html">Fullstack</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <h1>Understanding CSS</h1>
+    <p><strong>CSS (Cascading Style Sheets)</strong> is used to style and layout web pages.</p>
+
+    <h2>Ways to Add CSS</h2>
+    <ul>
+      <li><b>Inline CSS</b>: <code>&lt;p style="color:red;"&gt;Hello&lt;/p&gt;</code></li>
+      <li><b>Internal CSS</b>: Defined inside <code>&lt;style&gt;</code> in the <code>&lt;head&gt;</code></li>
+      <li><b>External CSS</b>: Linked using <code>&lt;link rel="stylesheet" href="style.css"&gt;</code></li>
+    </ul>
+
+    <h2>Selectors</h2>
+    <pre><code>
+p { color: blue; }        /* Tag selector */
+#idExample { color: red; } /* ID selector */
+.classExample { color: green; } /* Class selector */
+    </code></pre>
+
+    <h2>Box Model</h2>
+    <p>Every element is a box consisting of margin, border, padding, and content.</p>
+
+    <h2>Flexbox Example</h2>
+    <pre><code>
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+.item { background: lightblue; padding: 20px; }
+    </code></pre>
+  </div>
+  <a href="index.html" class="btn btn-primary mt-4">⬅ Back to Home</a>
+
+</body>
+</html>
